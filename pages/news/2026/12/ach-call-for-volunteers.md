@@ -17,7 +17,7 @@ We’re in need of ACH members for the following opportunities:
 
     Anyone interested is welcome to reach out, although the appointed officer must become an active ACH member at the time of appointment.
 
-    See application instructions [in this post](/news/2026/11/ach-call-deputy-comms-officer/).
+    See application instructions [in this post](/news/2026/12/ach-call-deputy-comms-officer/).
 
 <br>
 
