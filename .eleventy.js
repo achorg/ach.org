@@ -9,7 +9,12 @@ module.exports = function (eleventyConfig) {
       "/fonts/libre-franklin.css",
     "node_modules/@fontsource-variable/libre-franklin/files": "/fonts/files",
   });
-  eleventyConfig.setFrontMatterParsingOptions({ excerpt: true });
+  // Use an explicit excerpt marker. The default ("---") matches the first
+  // horizontal rule or table separator row in a page and strips it out.
+  eleventyConfig.setFrontMatterParsingOptions({
+    excerpt: true,
+    excerpt_separator: "<!-- excerpt -->",
+  });
 
   eleventyConfig.addCollection("news", (collectionApi) =>
     collectionApi.getFilteredByGlob("pages/news/**/*.md"),
