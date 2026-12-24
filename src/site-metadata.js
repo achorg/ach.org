@@ -7,16 +7,24 @@ module.exports = {
       link: "/about/",
       subMenu: [
         {
+          name: "History",
+          link: "/about/history/",
+        },
+        {
+          name: "Membership Benefits",
+          link: "/about/membership/",
+        },
+        {
+          name: "Join/Renew",
+          link: "/about/membership/join-renew/"
+        },
+        {
           name: "Constitution & Bylaws",
           link: "/about/constitution/",
         },
         {
           name: "Elections",
           link: "/about/elections/",
-        },
-        {
-          name: "History",
-          link: "/about/history/",
         },
         {
           name: "Officers and Council Members",
