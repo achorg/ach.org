@@ -26,14 +26,6 @@ module.exports = {
           name: "Elections",
           link: "/about/elections/",
         },
-        {
-          name: "Officers and Council Members",
-          link: "/about/officers/",
-        },
-        {
-          name: "Alumni",
-          link: "/about/alumni/",
-        },
       ],
     },
     {
@@ -41,7 +33,7 @@ module.exports = {
       link: "#",
       subMenu: [
         {
-          name: "Officers",
+          name: "Officers and Council Members",
           link: "/people/officers/",
         },
         {
