@@ -37,6 +37,20 @@ module.exports = {
       ],
     },
     {
+      name: "People",
+      link: "#",
+      subMenu: [
+        {
+          name: "Officers",
+          link: "/people/officers/",
+        },
+        {
+          name: "Alumni",
+          link: "/people/alumni/",
+        },
+      ],
+    },
+    {
       name: "Activities",
       link: "/activities",
       subMenu: [
@@ -70,7 +84,6 @@ module.exports = {
       name: "News",
       link: "/news/",
     },
-
     {
       name: "Log In",
       link: "https://ach.wildapricot.org/Sys/Login",
